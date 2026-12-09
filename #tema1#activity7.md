@@ -3,6 +3,7 @@ http://www.josedomingo.org/pledin/2011/10/ejemplos-del-modulo-rewrite-en-apache-
 
 Requisitos previos para realizar los ejercicios
 <img width="738" height="184" alt="image" src="https://github.com/user-attachments/assets/a4b2f7e1-2234-44bd-bed2-d7d68738c505" />
+
 Activamos el módulo rewrite y reiniciamos el servicio apache
 
 
