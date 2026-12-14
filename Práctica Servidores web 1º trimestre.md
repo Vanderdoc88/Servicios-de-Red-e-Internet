@@ -137,5 +137,18 @@ Asignamos una contraseña
 
 Ignorar
 
+<img width="772" height="88" alt="image" src="https://github.com/user-attachments/assets/64e762ad-c560-48f4-ae0e-0e866fafaa13" />
 
+Una vez instalado creamos el siguiente bloque de servidor
 
+<img width="916" height="576" alt="image" src="https://github.com/user-attachments/assets/d62fed8f-c599-4fce-b1eb-f2f9167bc314" />
+
+Y ponemos lo siguiente, escuchando el puerto 8080, con soporte PHP-FPM y acceso a /usr/share/phpmyadmin
+
+<img width="917" height="131" alt="image" src="https://github.com/user-attachments/assets/b1d9fd25-f088-4330-80ca-f7f33ce59e42" />
+
+Creamos el directorio y archivo de prueba
+
+<img width="915" height="158" alt="image" src="https://github.com/user-attachments/assets/75d7b60d-0527-47c4-a06a-dfc5aa2b22d4" />
+
+Y activamos el sitio nginx, aunque no se me ha reiniciado correctamente
