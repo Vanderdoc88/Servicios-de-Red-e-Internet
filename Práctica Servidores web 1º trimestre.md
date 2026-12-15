@@ -2,6 +2,30 @@
 
 **Instalación del servidor web apache. Usaremos dos dominios mediante el archivo hosts: centro.intranet y** **departamentos.centro.intranet. El primero servirá el contenido mediante wordpress y el segundo una aplicación en python**
 
+<img width="1616" height="744" alt="image" src="https://github.com/user-attachments/assets/4aca5964-2af9-4769-9f82-aace745c56ae" />
+
+Vamos a comenzar actualizando la máquina
+
+<img width="1619" height="745" alt="image" src="https://github.com/user-attachments/assets/3b3689ab-68b5-4655-9a33-1a851a8ffaad" />
+
+Y luego instalamos apache
+
+<img width="1617" height="737" alt="image" src="https://github.com/user-attachments/assets/d6cfdf5a-c0a2-45e2-8a7c-e41967902633" />
+
+Instalado, con el comando de la captura anterior, podemos ver todos los perfiles de aplicaciones ufw instalados
+
+<img width="624" height="219" alt="image" src="https://github.com/user-attachments/assets/556707e2-c21a-4f0e-824b-e47c6bc9e649" />
+
+Vamos a irnos solamente al puerto 80 (el de apache) para permitir el tráfico por ahi
+
+<img width="1610" height="747" alt="image" src="https://github.com/user-attachments/assets/cbd30688-ea10-44d8-a05a-5b8fafbde7dc" />
+
+He comprobado que mi servidor esta correctamente instalado accediendo a el desde el navegador localmente, puedo acceder correctamente al servidor desde mi firewall
+
+<img width="708" height="334" alt="image" src="https://github.com/user-attachments/assets/69cc9975-afd9-4fdb-a41f-3002d47647d2" />
+
+He instalado el comando curl, y he comprobado la IP publica de mi servidor
+
 <img width="643" height="96" alt="image" src="https://github.com/user-attachments/assets/c2672486-36b6-4066-8890-4b8e9b2413ee" />
 
 Vamos a empezar configurando el archivo /etc/hosts para meter los dominios.
